@@ -1,0 +1,9 @@
+# Server node_modules
+Server/node_modules/
+
+# Server env file
+Server/.env
+
+# Logs
+*.log
+
